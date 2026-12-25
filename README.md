@@ -78,5 +78,8 @@ Source code is included under `src/`. With [Zig](https://ziglang.org/) installed
 ## Prebuilt Binaries
 Download ready-to-use `dinput8.dll` packages (English & Chinese defaults) from [GitHub Releases](https://github.com/Jaylin-P/SWAT-4-Multilingual-Chat-Plugin/releases).
 
+## Feedback & Support
+If you encounter any issues or bugs, please send feedback to [support@swat4.cn](mailto:support@swat4.cn) — and please attach any supporting files (such as screenshots, `Swat4CnChat.log`, or reproduction steps) if available.
+
 ## License
 Released under the [MIT License](LICENSE).
