@@ -81,5 +81,8 @@
 .\src\build.ps1 -Lang zh
 ```
 
+## 问题反馈
+如在使用过程中遇到任何问题，请发送邮件反馈至 [support@swat4.cn](mailto:support@swat4.cn)（如有辅佐说明的附件，例如截图、`Swat4CnChat.log` 日志等，请一并带上）。
+
 ## 开源协议
 本项目基于 [MIT License](LICENSE) 开源。
